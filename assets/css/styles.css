@@ -1,0 +1,364 @@
+/* ==========================================================================
+   Butterfly Decorations By Saritha 2 — Rome, Italy
+   Custom Editorial Stylesheet (Works alongside Tailwind CSS Play CDN)
+   ========================================================================== */
+
+:root {
+  --ivory: #FCFBF8;
+  --linen: #F4EFEA;
+  --sand: #EAE1D5;
+  --ink: #1B1726;
+  --ink-muted: #5C5568;
+  --gold: #C98A2C;
+  --gold-light: #E8C589;
+  --rose: #D83A76;
+  --teal: #2F9C85;
+  --azure: #3B8FD9;
+  --violet: #5A46A8;
+  --surface-card: #FFFFFF;
+  --border-soft: rgba(27, 23, 38, 0.08);
+  --shadow-soft: 0 18px 45px -18px rgba(27, 23, 38, 0.14);
+  --shadow-hover: 0 26px 55px -18px rgba(27, 23, 38, 0.22);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--ivory);
+  color: var(--ink);
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background-color: var(--ivory);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-script {
+  font-family: 'Great Vibes', cursive;
+}
+
+/* ---------- Subtle Watercolor Butterfly Ambient Blobs ---------- */
+.watercolor-bg {
+  position: relative;
+  overflow: hidden;
+}
+
+.watercolor-bg::before,
+.watercolor-bg::after {
+  content: '';
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(75px);
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.42;
+}
+
+.watercolor-bg::before {
+  width: 34rem;
+  height: 34rem;
+  top: -10rem;
+  left: -10rem;
+  background: radial-gradient(circle, rgba(230, 159, 46, 0.35), rgba(216, 58, 118, 0.18), transparent 70%);
+}
+
+.watercolor-bg::after {
+  width: 36rem;
+  height: 36rem;
+  bottom: -12rem;
+  right: -10rem;
+  background: radial-gradient(circle, rgba(76, 163, 224, 0.28), rgba(90, 70, 168, 0.20), transparent 70%);
+}
+
+/* ---------- Rainbow Signature Hairline ---------- */
+.wing-gradient-bar {
+  background: linear-gradient(90deg, #E69F2E 0%, #D83A76 28%, #4CA3E0 56%, #3FA88C 78%, #5A46A8 100%);
+}
+
+.wing-gradient-text {
+  background: linear-gradient(100deg, #C98A2C 0%, #C8316D 38%, #4357A6 75%, #2D8F79 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* ---------- Floating Butterfly Subtle Animation ---------- */
+@keyframes floatSoft {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(3deg);
+  }
+}
+
+.animate-float-soft {
+  animation: floatSoft 7s ease-in-out infinite;
+}
+
+/* ---------- Glass / Scrolled Navigation ---------- */
+.site-nav {
+  transition: background-color 0.3s ease, box-shadow 0.3s ease, padding 0.3s ease, border-color 0.3s ease;
+}
+
+.site-nav.scrolled {
+  background-color: rgba(252, 251, 248, 0.94);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(27, 23, 38, 0.08);
+  box-shadow: 0 10px 30px -20px rgba(27, 23, 38, 0.18);
+}
+
+.nav-link {
+  position: relative;
+  transition: color 0.2s ease;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 2px;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, #E69F2E, #D83A76, #5A46A8);
+  transition: width 0.28s ease;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+}
+
+.nav-link.active {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* ---------- Editorial Cards ---------- */
+.editorial-card {
+  background: var(--surface-card);
+  border: 1px solid var(--border-soft);
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.35s ease;
+}
+
+.editorial-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-hover);
+  border-color: rgba(201, 138, 44, 0.35);
+}
+
+.editorial-card img {
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.editorial-card:hover img {
+  transform: scale(1.05);
+}
+
+/* ---------- Buttons ---------- */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: var(--ink);
+  color: #FFFFFF;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  border-radius: 9999px;
+  padding: 0.875rem 1.75rem;
+  box-shadow: 0 12px 26px -10px rgba(27, 23, 38, 0.45);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+}
+
+.btn-primary:hover {
+  background-color: #2D2540;
+  transform: translateY(-2px);
+  box-shadow: 0 16px 32px -12px rgba(27, 23, 38, 0.55);
+}
+
+.btn-gold {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: linear-gradient(135deg, #D59835 0%, #B8761A 100%);
+  color: #FFFFFF;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  border-radius: 9999px;
+  padding: 0.875rem 1.75rem;
+  box-shadow: 0 12px 26px -10px rgba(184, 118, 26, 0.5);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+}
+
+.btn-gold:hover {
+  filter: brightness(1.06);
+  transform: translateY(-2px);
+  box-shadow: 0 16px 34px -10px rgba(184, 118, 26, 0.6);
+}
+
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: rgba(255, 255, 255, 0.85);
+  color: var(--ink);
+  border: 1px solid rgba(27, 23, 38, 0.18);
+  font-weight: 600;
+  border-radius: 9999px;
+  padding: 0.875rem 1.75rem;
+  transition: all 0.25s ease;
+}
+
+.btn-outline:hover {
+  background: #FFFFFF;
+  border-color: var(--gold);
+  color: var(--ink);
+  transform: translateY(-2px);
+}
+
+/* ---------- Scroll Reveal Animations ---------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-delay-1 { transition-delay: 0.08s; }
+.reveal-delay-2 { transition-delay: 0.16s; }
+.reveal-delay-3 { transition-delay: 0.24s; }
+.reveal-delay-4 { transition-delay: 0.32s; }
+
+/* ---------- Gallery Filter Chips ---------- */
+.filter-chip {
+  transition: all 0.22s ease;
+  border: 1px solid rgba(27, 23, 38, 0.12);
+  background: #FFFFFF;
+  color: var(--ink-muted);
+}
+
+.filter-chip:hover {
+  border-color: var(--gold);
+  color: var(--ink);
+}
+
+.filter-chip.active {
+  background: var(--ink);
+  color: #FFFFFF;
+  border-color: var(--ink);
+  box-shadow: 0 10px 20px -10px rgba(27, 23, 38, 0.5);
+}
+
+.filter-chip .chip-count {
+  background: rgba(27, 23, 38, 0.08);
+  color: inherit;
+}
+
+.filter-chip.active .chip-count {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* ---------- Masonry Gallery ---------- */
+.masonry-grid {
+  column-count: 1;
+  column-gap: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .masonry-grid {
+    column-count: 2;
+  }
+}
+
+@media (min-width: 1024px) {
+  .masonry-grid {
+    column-count: 3;
+  }
+}
+
+@media (min-width: 1400px) {
+  .masonry-grid {
+    column-count: 4;
+  }
+}
+
+.masonry-item {
+  break-inside: avoid;
+  margin-bottom: 1.25rem;
+  display: inline-block;
+  width: 100%;
+}
+
+/* ---------- Lightbox Modal ---------- */
+.lightbox-backdrop {
+  background: rgba(14, 11, 20, 0.94);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.lightbox-open {
+  overflow: hidden;
+}
+
+/* ---------- FAQ Accordion ---------- */
+.faq-content {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.35s ease;
+}
+
+.faq-content > div {
+  overflow: hidden;
+}
+
+.faq-item.open .faq-content {
+  grid-template-rows: 1fr;
+}
+
+.faq-item.open .faq-chevron {
+  transform: rotate(180deg);
+}
+
+.faq-chevron {
+  transition: transform 0.3s ease;
+}
+
+/* ---------- Floating WhatsApp Pulse ---------- */
+@keyframes softPulse {
+  0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.45); }
+  70% { box-shadow: 0 0 0 14px rgba(37, 211, 102, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+}
+
+.wa-pulse {
+  animation: softPulse 2.8s infinite;
+}
+
+/* ---------- Logo Blend on Light Backgrounds ---------- */
+.logo-blend {
+  mix-blend-mode: multiply;
+}
+
+/* ---------- Hide Horizontal Scrollbar Cleanly ---------- */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
