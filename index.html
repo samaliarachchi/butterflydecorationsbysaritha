@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Butterfly Decorations By Saritha 2 — Event Decorator in Rome, Italy</title>
+  <meta name="description" content="Bespoke handmade event decorations in Rome, Italy for weddings, birthdays, baptisms, communions, engagements, and anniversary parties by Butterfly Decorations By Saritha 2." />
+  <link rel="icon" type="image/jpeg" href="assets/images/logo.jpg" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN (No Node.js Required) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: '#FCFBF8',
+            linen: '#F4EFEA',
+            ink: '#1B1726',
+            muted: '#5C5568',
+            gold: '#C98A2C',
+            rose: '#D83A76',
+            teal: '#2F9C85',
+            azure: '#3B8FD9',
+            violet: '#5A46A8'
+          },
+          fontFamily: {
+            display: ['Cormorant Garamond', 'Georgia', 'serif'],
+            script: ['Great Vibes', 'cursive'],
+            sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="bg-ivory text-ink selection:bg-gold/20 selection:text-ink">
+
+  <!-- Signature Top Hairline -->
+  <div class="wing-gradient-bar h-1 w-full fixed top-0 left-0 z-50"></div>
+
+  <!-- Navigation Header -->
+  <header id="site-nav" class="site-nav fixed top-1 left-0 right-0 z-40 bg-ivory/80 backdrop-blur-md border-b border-transparent">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3 shrink-0 group">
+        <img src="assets/images/logo.jpg" alt="Butterfly Decorations By Saritha 2 Logo" class="h-12 w-12 object-contain logo-blend transition-transform duration-300 group-hover:scale-105" />
+        <div class="leading-tight">
+          <span class="block font-display text-xl sm:text-2xl font-bold tracking-tight text-ink">Butterfly Decorations</span>
+          <span class="block text-[11px] uppercase tracking-[0.2em] text-gold font-semibold">By Saritha 2 · Rome</span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-muted">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="about.html" class="nav-link hover:text-ink">About</a>
+        <a href="services.html" class="nav-link hover:text-ink">Services</a>
+        <a href="gallery.html" class="nav-link hover:text-ink">Gallery</a>
+        <a href="reviews.html" class="nav-link hover:text-ink">Reviews</a>
+        <a href="contact.html" class="nav-link hover:text-ink">Contact</a>
+      </nav>
+
+      <div class="hidden sm:flex items-center gap-3">
+        <a href="tel:+393394600438" class="hidden xl:inline-flex items-center gap-1.5 text-sm font-semibold text-ink hover:text-gold transition-colors">
+          <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>+39 339 460 0438</span>
+        </a>
+        <a href="contact.html" class="btn-primary text-xs sm:text-sm px-5 py-2.5">Book Your Event</a>
+      </div>
+
+      <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full border border-ink/15 bg-white text-ink">
+        <svg id="menu-open-icon" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        <svg id="menu-close-icon" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-ivory border-t border-ink/10 shadow-xl px-6 py-5 space-y-3">
+      <a href="index.html" class="block py-2 text-base font-semibold text-ink border-b border-ink/5">Home</a>
+      <a href="about.html" class="block py-2 text-base text-muted hover:text-ink border-b border-ink/5">About Us</a>
+      <a href="services.html" class="block py-2 text-base text-muted hover:text-ink border-b border-ink/5">Services & Packages</a>
+      <a href="gallery.html" class="block py-2 text-base text-muted hover:text-ink border-b border-ink/5">Portfolio Gallery (44 Photos)</a>
+      <a href="reviews.html" class="block py-2 text-base text-muted hover:text-ink border-b border-ink/5">Reviews & Stories</a>
+      <a href="contact.html" class="block py-2 text-base text-muted hover:text-ink">Contact & Booking</a>
+      <div class="pt-3 flex flex-col gap-2.5">
+        <a href="contact.html" class="btn-primary w-full text-sm">Plan Your Celebration</a>
+        <a href="tel:+393394600438" class="btn-outline w-full text-sm">Call +39 339 460 0438</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="pt-20">
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="watercolor-bg relative pt-10 pb-20 lg:pt-16 lg:pb-28">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 relative z-10">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <!-- Left Editorial Copy -->
+          <div class="lg:col-span-6 space-y-7">
+            <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/90 border border-gold/30 shadow-sm text-xs font-semibold uppercase tracking-[0.18em] text-ink">
+              <span class="w-2 h-2 rounded-full bg-rose"></span>
+              <span>Rome, Italy · Acilia Sud & Beyond</span>
+            </div>
+
+            <h1 class="font-display text-5xl sm:text-6xl xl:text-[4.4rem] font-semibold leading-[1.03] tracking-tight text-ink">
+              Turning Rome’s special moments into
+              <span class="italic font-normal wing-gradient-text">unforgettable</span>
+              celebrations.
+            </h1>
+
+            <p class="text-base sm:text-lg text-muted leading-relaxed max-w-xl">
+              Handmade creations, bespoke floral arches, glowing neon backdrops, and seamless table styling for weddings, birthdays, baptisms, communions, engagements, and anniversary parties across Rome.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="contact.html" class="btn-gold text-sm sm:text-base">
+                <span>Book a Consultation</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+              <a href="gallery.html" class="btn-outline text-sm sm:text-base">
+                <span>Explore 44 Real Photos</span>
+              </a>
+            </div>
+
+            <!-- Trust Badges Row -->
+            <div class="flex flex-wrap items-center gap-6 pt-4 border-t border-ink/10 text-sm">
+              <div class="flex items-center gap-2">
+                <div class="flex text-gold">
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 0 0 .95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.368 2.448a1 1 0 0 0-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.368-2.448a1 1 0 0 0-1.175 0l-3.368 2.448c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 0 0-.364-1.118L2.05 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 0 0 .95-.69l1.299-3.957z"/></svg>
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 0 0 .95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.368 2.448a1 1 0 0 0-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.368-2.448a1 1 0 0 0-1.175 0l-3.368 2.448c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 0 0-.364-1.118L2.05 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 0 0 .95-.69l1.299-3.957z"/></svg>
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 0 0 .95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.368 2.448a1 1 0 0 0-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.368-2.448a1 1 0 0 0-1.175 0l-3.368 2.448c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 0 0-.364-1.118L2.05 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 0 0 .95-.69l1.299-3.957z"/></svg>
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 0 0 .95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.368 2.448a1 1 0 0 0-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.368-2.448a1 1 0 0 0-1.175 0l-3.368 2.448c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 0 0-.364-1.118L2.05 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 0 0 .95-.69l1.299-3.957z"/></svg>
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 0 0 .95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.368 2.448a1 1 0 0 0-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.368-2.448a1 1 0 0 0-1.175 0l-3.368 2.448c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 0 0-.364-1.118L2.05 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 0 0 .95-.69l1.299-3.957z"/></svg>
+                </div>
+                <span class="font-semibold text-ink">100% Recommended</span>
+                <span class="text-muted">on Facebook</span>
+              </div>
+              <div class="h-4 w-px bg-ink/15 hidden sm:block"></div>
+              <div class="text-muted"><strong class="text-ink">967+</strong> Followers · Est. 2023</div>
+            </div>
+          </div>
+
+          <!-- Right Layered Photo Collage -->
+          <div class="lg:col-span-6 relative">
+            <div class="grid grid-cols-12 gap-4 items-center">
+              <div class="col-span-7 relative">
+                <div class="rounded-[2rem] overflow-hidden shadow-2xl border-4 border-white aspect-[4/5]">
+                  <img src="assets/images/gallery/event-05-floral-50th-dais.jpg" alt="Ivory and yellow floral arch backdrop with neon script and taper candles" class="w-full h-full object-cover" />
+                </div>
+                <div class="hidden sm:flex items-center gap-3 absolute -bottom-6 -left-6 bg-white rounded-2xl p-3.5 shadow-xl border border-ink/10 animate-float-soft">
+                  <div class="w-11 h-11 rounded-xl bg-linen flex items-center justify-center">
+                    <img src="assets/images/logo.jpg" alt="Butterfly icon" class="w-9 h-9 object-contain logo-blend" />
+                  </div>
+                  <div>
+                    <p class="text-xs font-bold text-ink">Handmade Creations</p>
+                    <p class="text-[11px] text-muted">Unique & Personalized Decor</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-span-5 space-y-4">
+                <div class="rounded-[1.75rem] overflow-hidden shadow-xl border-4 border-white aspect-[4/5]">
+                  <img src="assets/images/gallery/event-08-bday18-03.jpg" alt="Navy and silver 18th birthday balloon arch with marquee numbers" class="w-full h-full object-cover" />
+                </div>
+                <div class="rounded-[1.75rem] overflow-hidden shadow-xl border-4 border-white aspect-[4/3]">
+                  <img src="assets/images/gallery/event-40-navygold-07.jpg" alt="Speranza First Holy Communion navy and gold banquet setup" class="w-full h-full object-cover" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== STATS STRIP ==================== -->
+    <section class="bg-ink text-white py-10 relative overflow-hidden">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+        <div class="reveal">
+          <p class="font-display text-4xl sm:text-5xl font-semibold text-[#E8C589]">100%</p>
+          <p class="text-xs uppercase tracking-[0.18em] text-white/70 mt-1">Facebook Recommended</p>
+        </div>
+        <div class="reveal reveal-delay-1">
+          <p class="font-display text-4xl sm:text-5xl font-semibold text-[#E8C589]">All Events</p>
+          <p class="text-xs uppercase tracking-[0.18em] text-white/70 mt-1">Weddings · Birthdays · Baptisms</p>
+        </div>
+        <div class="reveal reveal-delay-2">
+          <p class="font-display text-4xl sm:text-5xl font-semibold text-[#E8C589]">44+</p>
+          <p class="text-xs uppercase tracking-[0.18em] text-white/70 mt-1">Showcase Photos Live</p>
+        </div>
+        <div class="reveal reveal-delay-3">
+          <p class="font-display text-4xl sm:text-5xl font-semibold text-[#E8C589]">24/7</p>
+          <p class="text-xs uppercase tracking-[0.18em] text-white/70 mt-1">Open for Rome Inquiries</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EVERY OCCASION WE STYLE ==================== -->
+    <section class="py-20 lg:py-28 bg-ivory">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14 reveal">
+          <div class="max-w-2xl">
+            <span class="text-xs font-semibold uppercase tracking-[0.22em] text-gold">Our Craft & Occasions</span>
+            <h2 class="font-display text-4xl sm:text-5xl font-semibold text-ink mt-2 leading-tight">
+              Decorations tailored for <span class="italic font-normal">every</span> milestone
+            </h2>
+          </div>
+          <a href="services.html" class="inline-flex items-center gap-2 text-sm font-semibold text-ink hover:text-gold transition-colors">
+            <span>View All Services & Packages</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7">
+          <!-- Weddings -->
+          <a href="services.html?category=weddings" class="editorial-card rounded-3xl overflow-hidden group reveal">
+            <div class="aspect-[4/3] overflow-hidden bg-linen">
+              <img src="assets/images/gallery/event-05-floral-50th-dais.jpg" alt="Weddings and Reception Styling in Rome" class="w-full h-full object-cover" />
+            </div>
+            <div class="p-6">
+              <span class="text-[11px] uppercase tracking-[0.18em] text-gold font-semibold">Romance & Elegance</span>
+              <h3 class="font-display text-2xl font-semibold text-ink mt-1">Weddings & Engagements</h3>
+              <p class="text-sm text-muted mt-2 leading-relaxed">Floral hoops, white draped banquet tables, candlelit cake stages, and bespoke welcome easels.</p>
+            </div>
+          </a>
+
+          <!-- Birthday Parties -->
+          <a href="services.html?category=birthdays" class="editorial-card rounded-3xl overflow-hidden group reveal reveal-delay-1">
+            <div class="aspect-[4/3] overflow-hidden bg-linen">
+              <img src="assets/images/gallery/event-22-bday18-16.jpg" alt="Milestone 18th and Birthday Party Decorations" class="w-full h-full object-cover" />
+            </div>
+            <div class="p-6">
+              <span class="text-[11px] uppercase tracking-[0.18em] text-rose font-semibold">1st · 18th · 25th · 50th</span>
+              <h3 class="font-display text-2xl font-semibold text-ink mt-1">Birthday Celebrations</h3>
+              <p class="text-sm text-muted mt-2 leading-relaxed">Custom balloon arches, giant light-up marquee numbers, neon script signs, and themed pedestals.</p>
+            </div>
+          </a>
+
+          <!-- Baptisms & Communions -->
+          <a href="services.html?category=sacred" class="editorial-card rounded-3xl overflow-hidden group reveal reveal-delay-2">
+            <div class="aspect-[4/3] overflow-hidden bg-linen">
+              <img src="assets/images/gallery/event-34-navygold-01.jpg" alt="Baptism and First Holy Communion Decorations" class="w-full h-full object-cover" />
+            </div>
+            <div class="p-6">
+              <span class="text-[11px] uppercase tracking-[0.18em] text-teal font-semibold">Sacred Milestones</span>
+              <h3 class="font-display text-2xl font-semibold text-ink mt-1">Baptisms & Communions</h3>
+              <p class="text-sm text-muted mt-2 leading-relaxed">Graceful ivory, gold, and dove-inspired arches, golden cross backdrops, and full dining hall styling.</p>
+            </div>
+          </a>
+
+          <!-- Luxe Evening Galas -->
+          <a href="services.html?category=anniversary" class="editorial-card rounded-3xl overflow-hidden group reveal">
+            <div class="aspect-[4/3] overflow-hidden bg-linen">
+              <img src="assets/images/gallery/event-25-redgold-03.jpg" alt="Anniversary and Red Gold Evening Gala Setup" class="w-full h-full object-cover" />
+            </div>
+            <div class="p-6">
+              <span class="text-[11px] uppercase tracking-[0.18em] text-violet font-semibold">Private Dinners & Galas</span>
+              <h3 class="font-display text-2xl font-semibold text-ink mt-1">Anniversary Parties</h3>
+              <p class="text-sm text-muted mt-2 leading-relaxed">Rich crimson, chrome gold, velvet pedestals, and warm ambient LED garlands for unforgettable nights.</p>
+            </div>
+          </a>
+
+          <!-- Kids & Outdoor Themes -->
+          <a href="services.html?category=kids" class="editorial-card rounded-3xl overflow-hidden group reveal reveal-delay-1">
+            <div class="aspect-[4/3] overflow-hidden bg-linen">
+              <img src="assets/images/gallery/event-31-soccer-02.jpg" alt="Outdoor Football and Character Theme Kids Parties" class="w-full h-full object-cover" />
+            </div>
+            <div class="p-6">
+              <span class="text-[11px] uppercase tracking-[0.18em] text-azure font-semibold">Indoor & Garden Setups</span>
+              <h3 class="font-display text-2xl font-semibold text-ink mt-1">Kids & Theme Parties</h3>
+              <p class="text-sm text-muted mt-2 leading-relaxed">Football arches, anime & fantasy character backdrops, and sunny Roman garden party zones.</p>
+            </div>
+          </a>
+
+          <!-- Cake & Table Styling -->
+          <a href="services.html?category=tables" class="editorial-card rounded-3xl overflow-hidden group reveal reveal-delay-2">
+            <div class="aspect-[4/3] overflow-hidden bg-linen">
+              <img src="assets/images/gallery/event-02-ishini-25th.jpg" alt="Custom Cake Tables and Banquet Styling" class="w-full h-full object-cover" />
+            </div>
+            <div class="p-6">
+              <span class="text-[11px] uppercase tracking-[0.18em] text-gold font-semibold">Fine Details</span>
+              <h3 class="font-display text-2xl font-semibold text-ink mt-1">Banquet & Cake Styling</h3>
+              <p class="text-sm text-muted mt-2 leading-relaxed">Custom table linens, floral hoop centerpieces, candle holders, and coordinated cake displays.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SIGNATURE COVER FEATURE / STORY ==================== -->
+    <section class="py-20 lg:py-28 bg-linen watercolor-bg">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 relative z-10">
+        <div class="grid lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-6 reveal">
+            <div class="relative">
+              <div class="rounded-[2.2rem] overflow-hidden shadow-2xl border-8 border-white aspect-[3/2]">
+                <img src="assets/images/gallery/cover-hero.jpg" alt="Saritha Samaliarachchige with blue and white floral arch setup in Rome" class="w-full h-full object-cover" />
+              </div>
+              <div class="absolute -bottom-5 -right-4 sm:right-6 bg-ink text-white px-6 py-4 rounded-2xl shadow-xl">
+                <p class="font-script text-2xl text-[#E8C589] leading-none">With Love from Rome</p>
+                <p class="text-xs text-white/80 mt-1">Saritha Samaliarachchige · Founder</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 space-y-6 reveal reveal-delay-1">
+            <span class="text-xs font-semibold uppercase tracking-[0.22em] text-gold">Meet the Studio</span>
+            <h2 class="font-display text-4xl sm:text-5xl font-semibold text-ink leading-tight">
+              “Make your dream party come alive with handmade artistry.”
+            </h2>
+            <p class="text-muted leading-relaxed text-base">
+              Founded in Rome in December 2023, <strong class="text-ink">Butterfly Decorations By Saritha 2</strong> blends warm hospitality, creative floral design, and obsessive attention to detail. Every arch, welcome board, centerpiece, and balloon garland is thoughtfully tailored to your venue, colors, and family story.
+            </p>
+            <div class="grid sm:grid-cols-2 gap-4 pt-2">
+              <div class="bg-white/90 rounded-2xl p-4 border border-ink/8">
+                <p class="font-display text-xl font-semibold text-ink">Seamless Coordination</p>
+                <p class="text-xs text-muted mt-1 leading-relaxed">Direct communication from concept sketches through final venue takedown.</p>
+              </div>
+              <div class="bg-white/90 rounded-2xl p-4 border border-ink/8">
+                <p class="font-display text-xl font-semibold text-ink">Trusted Local Partners</p>
+                <p class="text-xs text-muted mt-1 leading-relaxed">Coordinated cakes with Bakes By ShaSh & photography by Rome’s finest.</p>
+              </div>
+            </div>
+            <div class="pt-3 flex flex-wrap gap-4">
+              <a href="about.html" class="btn-primary text-sm">Our Story & Team</a>
+              <a href="https://www.facebook.com/profile.php?id=61554340157624" target="_blank" rel="noopener" class="btn-outline text-sm">Follow on Facebook</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PORTFOLIO PREVIEW MOSAIC ==================== -->
+    <section class="py-20 lg:py-28 bg-ivory">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+          <span class="text-xs font-semibold uppercase tracking-[0.22em] text-gold">Real Rome Events</span>
+          <h2 class="font-display text-4xl sm:text-5xl font-semibold text-ink mt-2">Featured Portfolio Highlights</h2>
+          <p class="text-muted mt-3">Every single photo is a real celebration handcrafted by our team in Rome — click any celebration to browse the full 44-photo collection.</p>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 reveal">
+          <a href="gallery.html?filter=bday18" class="group relative overflow-hidden rounded-2xl aspect-[3/4] md:row-span-2 md:aspect-auto">
+            <img src="assets/images/gallery/event-17-bday18-cake.jpg" alt="Danidu 18th Birthday Custom Cake" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+            <div class="absolute inset-0 bg-gradient-to-t from-ink/80 via-transparent to-transparent flex items-end p-5">
+              <div>
+                <p class="text-[11px] uppercase tracking-[0.18em] text-[#E8C589] font-semibold">18th Milestone</p>
+                <p class="font-display text-xl text-white">Danidu’s Navy & Gold Party</p>
+              </div>
+            </div>
+          </a>
+          <a href="gallery.html?filter=communion" class="group relative overflow-hidden rounded-2xl aspect-square">
+            <img src="assets/images/gallery/event-36-navygold-03.jpg" alt="Speranza Communion Welcome Easel" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+            <div class="absolute inset-0 bg-gradient-to-t from-ink/75 via-transparent to-transparent flex items-end p-4">
+              <p class="font-display text-lg text-white">First Holy Communion</p>
+            </div>
+          </a>
+          <a href="gallery.html?filter=floral50" class="group relative overflow-hidden rounded-2xl aspect-square">
+            <img src="assets/images/gallery/event-03-floral-50th-table.jpg" alt="50th Floral Hoop Table Centerpiece" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+            <div class="absolute inset-0 bg-gradient-to-t from-ink/75 via-transparent to-transparent flex items-end p-4">
+              <p class="font-display text-lg text-white">50th Floral Centerpiece</p>
+            </div>
+          </a>
+          <a href="gallery.html?filter=kids" class="group relative overflow-hidden rounded-2xl aspect-[3/4] md:row-span-2 md:aspect-auto">
+            <img src="assets/images/gallery/event-43-anime-purple.jpg" alt="Purple Character Theme Birthday Backdrop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+            <div class="absolute inset-0 bg-gradient-to-t from-ink/80 via-transparent to-transparent flex items-end p-5">
+              <div>
+                <p class="text-[11px] uppercase tracking-[0.18em] text-[#E8C589] font-semibold">Kids & Theme</p>
+                <p class="font-display text-xl text-white">Galaxy Character Arch</p>
+              </div>
+            </div>
+          </a>
+          <a href="gallery.html?filter=floral50" class="group relative overflow-hidden rounded-2xl aspect-square">
+            <img src="assets/images/gallery/event-04-floral-50th-cake.jpg" alt="Golden Candlelight Cake" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+            <div class="absolute inset-0 bg-gradient-to-t from-ink/75 via-transparent to-transparent flex items-end p-4">
+              <p class="font-display text-lg text-white">Cake Table Styling</p>
+            </div>
+          </a>
+          <a href="gallery.html?filter=communion" class="group relative overflow-hidden rounded-2xl aspect-square">
+            <img src="assets/images/gallery/event-37-navygold-04.jpg" alt="Navy and Gold Banquet Table Setup" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+            <div class="absolute inset-0 bg-gradient-to-t from-ink/75 via-transparent to-transparent flex items-end p-4">
+              <p class="font-display text-lg text-white">Banquet Table Decor</p>
+            </div>
+          </a>
+        </div>
+
+        <div class="text-center mt-12">
+          <a href="gallery.html" class="btn-primary text-sm sm:text-base">
+            <span>Browse Full Gallery (44 Photos)</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CLIENT TESTIMONIAL SPOTLIGHT ==================== -->
+    <section class="py-20 bg-linen">
+      <div class="max-w-5xl mx-auto px-5 sm:px-8 text-center reveal">
+        <span class="text-xs font-semibold uppercase tracking-[0.22em] text-gold">Client Love · Facebook Verified</span>
+        <div class="flex justify-center gap-1 text-gold my-5">
+          <svg class="w-6 h-6 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 0 0 .95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.368 2.448a1 1 0 0 0-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.368-2.448a1 1 0 0 0-1.175 0l-3.368 2.448c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 0 0-.364-1.118L2.05 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 0 0 .95-.69l1.299-3.957z"/></svg>
+          <svg class="w-6 h-6 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 0 0 .95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.368 2.448a1 1 0 0 0-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.368-2.448a1 1 0 0 0-1.175 0l-3.368 2.448c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 0 0-.364-1.118L2.05 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 0 0 .95-.69l1.299-3.957z"/></svg>
+          <svg class="w-6 h-6 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 0 0 .95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.368 2.448a1 1 0 0 0-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.368-2.448a1 1 0 0 0-1.175 0l-3.368 2.448c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 0 0-.364-1.118L2.05 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 0 0 .95-.69l1.299-3.957z"/></svg>
+          <svg class="w-6 h-6 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 0 0 .95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.368 2.448a1 1 0 0 0-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.368-2.448a1 1 0 0 0-1.175 0l-3.368 2.448c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 0 0-.364-1.118L2.05 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 0 0 .95-.69l1.299-3.957z"/></svg>
+          <svg class="w-6 h-6 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 0 0 .95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.368 2.448a1 1 0 0 0-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.368-2.448a1 1 0 0 0-1.175 0l-3.368 2.448c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 0 0-.364-1.118L2.05 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 0 0 .95-.69l1.299-3.957z"/></svg>
+        </div>
+        <blockquote class="font-display text-3xl sm:text-4xl italic text-ink leading-snug">
+          “Communication excellent, coordination excellent, punctuality excellent — the job was done perfectly. Thank you for making one of the most special moments of our lives so beautiful.”
+        </blockquote>
+        <p class="mt-6 text-sm font-semibold text-ink">Subhashini Ranasinghe</p>
+        <p class="text-xs text-muted mt-0.5">Verified Facebook Recommendation · 100% Recommended (7 Reviews)</p>
+        <a href="reviews.html" class="inline-flex items-center gap-2 text-sm font-semibold text-gold hover:text-ink transition-colors mt-7">
+          <span>Read More Client Stories</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- ==================== CTA BAND ==================== -->
+    <section class="bg-ink text-white py-20 relative overflow-hidden">
+      <div class="wing-gradient-bar h-1 w-full absolute top-0 left-0 opacity-80"></div>
+      <div class="max-w-5xl mx-auto px-5 sm:px-8 text-center relative z-10 reveal">
+        <p class="font-script text-3xl sm:text-4xl text-[#E8C589]">Ready to celebrate?</p>
+        <h2 class="font-display text-4xl sm:text-5xl font-semibold mt-2">
+          Let’s design your dream celebration in Rome.
+        </h2>
+        <p class="text-white/75 mt-4 max-w-xl mx-auto">
+          Share your event date, venue, and favorite inspiration colors — Saritha will craft a personalized decoration proposal made just for you.
+        </p>
+        <div class="flex flex-wrap justify-center gap-4 mt-8">
+          <a href="contact.html" class="btn-gold">Start Planning Today</a>
+          <a href="https://wa.me/393394600438?text=Hello%20Butterfly%20Decorations%20By%20Saritha%202!%20I%20would%20like%20to%20inquire%20about%20event%20decorations%20in%20Rome." target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-white/10 hover:bg-white/20 border border-white/20 font-semibold text-sm transition-all">
+            <span>Message on WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-[#14111D] text-white/80 pt-16 pb-10">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+        <div class="space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-12 h-12 rounded-xl bg-white p-1.5 flex items-center justify-center shrink-0">
+              <img src="assets/images/logo.jpg" alt="Butterfly Decorations By Saritha 2" class="w-full h-full object-contain" />
+            </div>
+            <div>
+              <p class="font-display text-xl font-semibold text-white leading-tight">Butterfly Decorations</p>
+              <p class="text-[11px] uppercase tracking-[0.2em] text-[#E8C589]">By Saritha 2</p>
+            </div>
+          </div>
+          <p class="text-sm text-white/65 leading-relaxed">
+            Handmade creations, unique & personalized party decorations in Rome, Italy for every family milestone.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="text-xs uppercase tracking-[0.2em] text-[#E8C589] font-semibold mb-4">Explore</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="index.html" class="hover:text-white transition-colors">Home</a></li>
+            <li><a href="about.html" class="hover:text-white transition-colors">About Us</a></li>
+            <li><a href="services.html" class="hover:text-white transition-colors">Services & Packages</a></li>
+            <li><a href="gallery.html" class="hover:text-white transition-colors">Portfolio Gallery</a></li>
+            <li><a href="reviews.html" class="hover:text-white transition-colors">Client Reviews</a></li>
+            <li><a href="contact.html" class="hover:text-white transition-colors">Contact & Booking</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-xs uppercase tracking-[0.2em] text-[#E8C589] font-semibold mb-4">Events Covered</h4>
+          <ul class="space-y-2.5 text-sm text-white/65">
+            <li>Weddings & Engagements</li>
+            <li>Birthday Parties (All Ages)</li>
+            <li>Baptisms & First Communions</li>
+            <li>Anniversary Galas</li>
+            <li>Religious & Banquet Setups</li>
+            <li>Kids & Outdoor Garden Themes</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-xs uppercase tracking-[0.2em] text-[#E8C589] font-semibold mb-4">Contact Rome Studio</h4>
+          <ul class="space-y-3 text-sm">
+            <li class="flex items-start gap-2.5">
+              <svg class="w-4 h-4 text-[#E8C589] mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Rome, Italy (Acilia Sud & all surrounding areas)</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <svg class="w-4 h-4 text-[#E8C589] shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <a href="tel:+393394600438" class="hover:text-white transition-colors">+39 339 460 0438</a>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <svg class="w-4 h-4 text-[#E8C589] shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+              <a href="https://www.facebook.com/profile.php?id=61554340157624" target="_blank" rel="noopener" class="hover:text-white transition-colors">Facebook Page (967+ followers)</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/50">
+        <p>© <span data-current-year>2026</span> Butterfly Decorations By Saritha 2 · Rome, Italy. All rights reserved.</p>
+        <p>Handcrafted Event Decorations · Open Always for Inquiries</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Quick Button -->
+  <a href="https://wa.me/393394600438?text=Hello%20Butterfly%20Decorations%20By%20Saritha%202!" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" class="wa-pulse fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-[#25D366] text-white flex items-center justify-center shadow-2xl hover:scale-105 transition-transform">
+    <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.46 0 .09 5.37.09 11.97c0 2.11.55 4.17 1.6 5.99L0 24l6.21-1.63a11.93 11.93 0 0 0 5.84 1.49h.01c6.6 0 11.97-5.37 11.97-11.97 0-3.2-1.25-6.21-3.51-8.41zm-8.46 18.36h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.22-3.68.97.98-3.59-.24-.37a9.92 9.92 0 0 1-1.52-5.3c0-5.48 4.46-9.94 9.95-9.94 2.66 0 5.15 1.03 7.03 2.91a9.89 9.89 0 0 1 2.91 7.03c0 5.48-4.46 9.89-9.97 9.89zm5.45-7.43c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.05 1.02-1.05 2.49 0 1.47 1.07 2.89 1.22 3.09.15.2 2.11 3.22 5.11 4.52.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/></svg>
+  </a>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
